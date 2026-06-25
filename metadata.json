@@ -1,0 +1,9 @@
+
+{
+  "name": "Smart Life OS",
+  "description": "A futuristic AI-powered smart home and productivity dashboard with a modern glassmorphism aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
